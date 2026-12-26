@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Three Finger Screenshot</string>
+    <string name="settings_title">Three Finger Screenshot Settings</string>
+    <string name="service_description">Takes a screenshot when you swipe down with 3 fingers.</string>
+</resources>
